@@ -17,7 +17,8 @@ Kanary is a video streaming service providing access to documentaries and indepe
 ### 7. Search
 - Logged in users can search films by keyword in search bar
 
-## **Bonus**: Share
+
+### **Bonus**: Share
 - Logged in users can share link to any movie
-## **Bonus**: Dashboard
+### **Bonus**: Dashboard
 - Logged in users can navigate to their dashboard, which has list of recommended videos
