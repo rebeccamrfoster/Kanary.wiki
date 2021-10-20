@@ -6,4 +6,4 @@ Welcome to the Kanary Wiki!
 - [Schema](https://github.com/rebeccamrfoster/Kanary/wiki/Schema)
 - [Sample State](https://github.com/rebeccamrfoster/Kanary.git/Sample-State)
 - [Frontend Routes and Components](https://github.com/rebeccamrfoster/Kanary/wiki/Frontend-Routes-and-Components)
-- [Backend Routes](https://github.com/rebeccamrfoster/Kanary.git/Backend-Routes)
+- [Backend Routes](https://github.com/rebeccamrfoster/Kanary/wiki/Backend-Routes)
