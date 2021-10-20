@@ -11,7 +11,7 @@ Kanary is a video streaming service providing access to documentaries and indepe
 ### 4. Organization by genre
 - Logged in users can select specific genre to view list of films
 ### 5. My Watchlist (CRUD)
-- Logged in users can view list of previously watched videos
+- Logged in users can view list of previously watched films
 ### 6. Ratings
 - Logged in users can rate movies on a 5-point scale
 ### 7. Search
