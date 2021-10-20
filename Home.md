@@ -1,3 +1,5 @@
+Welcome to the Kanary Wiki!
+
 # Kanary Design Documents
 [Kanary Live](https://github.com/rebeccamrfoster/Kanary.git)
 - [MVP List](https://github.com/rebeccamrfoster/Kanary/wiki/MVP-List)
