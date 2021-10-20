@@ -1,6 +1,5 @@
 # Postgres Database Schema
 
-`users`
 
 {| class="wikitable" 
 |-
