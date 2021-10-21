@@ -8,12 +8,12 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - Users can create a new account
 - Users can log in with an existing account
 - Users can log in with a Demo account
-- Users cannot access website features without logging in (e.g., Adding to My Watchlist, Video Playback, Search)
+- Users cannot access website features without logging in (e.g., Genre, Adding to My Watchlist, Video Playback, Search)
 - Appropriate error messages are displayed when the user provides incorrect credentials
 
 ### 3. Production README (1/2 day)
 
-### 4. Organization by Genre (2 days)
+### 4. Genre (2 days)
 - Upon logging in, films are organized by genre on the film index page
 - Films are organized in rows like conveyor belts -- clicking an arrow on either side of the row causes the row to shift and a new selection of films to appear
 - Clicking on any genre title will redirect to a page with a list of films within that genre
