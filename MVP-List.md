@@ -28,8 +28,8 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - When the film is opened into its show page, users can click "+ My List" to add it to their Watchlist
 - Users can click on "My Watchlist" from any page on the website to view the list of films they have added to their Watchlist
 - Each film is displayed on its row with the thumbnail, title, description, and two buttons:
-* - Clicking "Watch Now" will open the film into its show page
-* - Clicking "Remove" will delete the film from the user's Watchlist
+  - Clicking "Watch Now" will open the film into its show page
+  - Clicking "Remove" will delete the film from the user's Watchlist
 
 ### 6. Video Playback (2 days)
 - Upon opening a particular film into its show page, users can click play on the thumbnail to begin watching the film
