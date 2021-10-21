@@ -4,11 +4,12 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 
 ### 1. Hosting on Heroku (1/2 day)
 
-### 2. User authentication and demo log in (1 day)
+### 2. User authentication (1 day)
 - Users can create a new account
 - Users can log in with an existing account
 - Users can log in with a Demo account
 - Users cannot access website features without logging in (e.g., Adding to My Watchlist, Video Playback, Search)
+- Appropriate error messages are displayed when the user provides incorrect credentials
 
 ### 3. Production README (1/2 day)
 
@@ -28,7 +29,7 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - Users can click on "My Watchlist" from any page on the website to view the list of films they have added to their Watchlist
 - Each film is displayed on its own row with the thumbnail, title, description, and two buttons:
 * - Clicking "Watch Now" will open the film into its own show page
-* - Clicing "Remove" will delete the film from the user's Watchlist
+* - Clicking "Remove" will delete the film from the user's Watchlist
 
 ### 6. Video Playback (2 days)
 - Upon opening a particular film into its own show page, users can click play on the thumbnail to begin watching the film
@@ -38,9 +39,12 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - Users can type in the search bar from any page to search films by genre, title, and director
 - On the film index page, users can select a genre from a dropdown menu, which will take them to a new page that displays films of that genre
 
+# BONUS
 
 ### _Bonus_: Time Passed Since Adding to WatchList
 - Each film on the Watchlist is displayed with a timestamp that indicates how many days ago the film was added to the Watchlist
+### _Bonus_: Film Conveyer Belt on Landing Page
+- Users who have not yet logged in can scroll down to see two conveyer belt rows of un-clickable films
 ### _Bonus_: Share
 - Upon opening a particular film in its own page, logged in users can click "Share" and copy the provided link to share the film
 ### _Bonus_: Dashboard
