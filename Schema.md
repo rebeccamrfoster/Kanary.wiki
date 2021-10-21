@@ -30,31 +30,40 @@
 | `updated_at`  | datetime  | not null                       |
 
 - index on `genre_id`
+  - `genre_id` references `genres` table
 
 # `genres`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| `id`        | integer   | not null, primary key     |
-| `name`      | string    | not null, indexed, unique |
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | integer   | not null, primary key     |
+| `name`       | string    | not null, indexed, unique |
+| `created_at` | datetime  | not null                  |
+| `updated_at` | datetime  | not null                  |
 
 - index on `name, unique: true`
 
-# `movie_genre`
+# `movies` and `genre` Join Table
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `movie_id`  | integer   | not null, indexed, foreign key |
-| `genre_id`  | integer   | not null, indexed, foreign key |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `movie_id`   | integer   | not null, indexed, foreign key |
+| `genre_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 - index on `movie_id`
+  - `movie_id` references `movies` table
 - index on `genre_id`
+  - `genre_id` references `genres` table
 
 # `watchlists`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `user_id`   | integer   | not null, indexed, foreign key |
-| `movie_id`  | integer   | not null, indexed, foreign key |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `movie_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
