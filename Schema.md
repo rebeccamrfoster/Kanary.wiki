@@ -31,7 +31,18 @@
 
 # `genres`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| `id`        | integer   | not null, primary key     |
-| category    | string    | not null, indexed, unique |
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `name`      | string    | not null              |
+
+# `movie_genre`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `movie_id`  | integer   | not null, indexed, foreign key |
+| `genre_id`  | integer   | not null, indexed, foreign key |
+
+- index on `movie_id`
+- index on `genre_id`
