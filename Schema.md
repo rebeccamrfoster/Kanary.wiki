@@ -31,10 +31,12 @@
 
 # `genres`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`        | integer   | not null, primary key |
-| `name`      | string    | not null              |
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| `id`        | integer   | not null, primary key     |
+| `name`      | string    | not null, indexed, unique |
+
+- index on `name, unique: true`
 
 # `movie_genre`
 
