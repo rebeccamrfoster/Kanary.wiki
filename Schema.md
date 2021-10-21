@@ -43,7 +43,7 @@
 
 - index on `name, unique: true`
 
-# `movies` and `genre` Join Table
+# `movies` and `genres` Join Table
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
