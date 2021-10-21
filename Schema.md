@@ -17,17 +17,19 @@
 
 # `movies`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `title`       | string    | not null              |
-| `year`        | integer   | not null              |
-| `duration`    | integer   | not null              |
-| `genre`       | string    | not null              |
-| `description` | string    | not null              |
-| `director`    | string    | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `year`        | integer   | not null                       |
+| `duration`    | integer   | not null                       |
+| `genre_id`    | integer   | not null, indexed, foreign_key |
+| `description` | string    | not null                       |
+| `director`    | string    | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+- index on `genre_id`
 
 # `genres`
 
