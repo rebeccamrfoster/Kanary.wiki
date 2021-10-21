@@ -47,7 +47,5 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - Users who have not yet logged in can scroll down to see two conveyer belt rows of un-clickable films
 ### _Bonus_: Share
 - Upon opening a particular film in its show page, logged in users can click "Share" and copy the provided link to share the film
-### _Bonus_: Dashboard
-- Logged in users can navigate to their dashboard, which has list of recommended videos
 ### _Bonus_: Ratings
 - Logged in users can rate films on a 5-point scale
