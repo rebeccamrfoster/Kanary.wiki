@@ -19,9 +19,9 @@ Kanary is a clone of Kanopy. It is a video streaming service that provides acces
 - Clicking on any genre title will redirect to a page with a list of films within that genre
 - Each film's title appears directly below its thumbnail
 - When hovering over a particular film:
-- - Users can read the short description that appears over the thumbnail
-- - Users can click "Watch", opening the film into its own show page where users can proceed to watch it
-- - Users can click "+ My List" to add the film to their Watchlist
+ - Users can read the short description that appears over the thumbnail
+ - Users can click "Watch", opening the film into its own show page where users can proceed to watch it
+ - Users can click "+ My List" to add the film to their Watchlist
 
 ### 5. My Watchlist (CRUD) (2 days)
 - When hovering over a particular film on the film index page, users can click "+ My List" to add it to their Watchlist
