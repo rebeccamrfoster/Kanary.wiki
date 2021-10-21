@@ -1,6 +1,6 @@
 # MVP List
 
-Kanary is a clone of Kanopy. It is a video streaming service that provides access to documentaries and independent films with a unique social, cultural, or political impact. Kanary is intended for use in an educational setting.
+Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary is a video streaming service that provides access to documentaries and independent films with a unique social, cultural, or political impact.
 
 ### 1. Hosting on Heroku (1/2 day)
 
