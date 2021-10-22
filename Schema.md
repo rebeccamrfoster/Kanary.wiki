@@ -29,6 +29,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+// genre might need to be array of genre ids: t.integer :A_options, array: true, default: []
 - index on `genre_id`
   - `genre_id` references `genres` table
 
