@@ -69,7 +69,7 @@
         loading: false
     }, 
     errors: {
-        email: [
+        login: [
             "It looks like this email address is invalid. Please try again.", 
             "The password you've entered is incorrect. Please try again."
         ]
