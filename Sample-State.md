@@ -24,7 +24,7 @@
                     duration: 111,
                     description: "Oscar-winner for Best Picture, MOONLIGHT is a moving and transcendent look at three defining chapters in the life of Chiron, a young man growing up in Miami.",
                     director: "Barry Jenkins",
-                    genreIds: [1, 2]
+                    genreIds: [1, 2] // need to update schema to reflect that this value is an array
                 },
                 2: {
                     id: 1,
