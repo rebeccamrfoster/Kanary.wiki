@@ -10,7 +10,7 @@
                     id: 24,
                     name: "Rebecca",
                     email: "rebeccamrfoster@gmail.com",
-                    watchlistIds: [1, 2, 3]
+                    watchlistIds: [1, 2, 3] // is this key-value pair necessary?
                 }
             },
             allIds: [24]
