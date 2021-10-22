@@ -1,6 +1,6 @@
 # Sample State
 
-```json
+```ruby
 {
     entities: {
         // Current user (with id 24) is only user in store
