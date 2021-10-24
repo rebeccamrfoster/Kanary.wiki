@@ -104,24 +104,24 @@
 }
 ```
 
-### Associations:
-User model:
+## Associations:
+### User model:
     user has_many watchlists
 
     user has_many movies through watchlists
-Movie model:
+### Movie model:
     movie has_many watchlists
     movie has_many moviegenres
 
     movie has_many genres through moviegenres
     movie has_many users through watchlists // not necessary
-Genre model:
+### Genre model:
     genre has_many moviegenres
 
     has_many movies through moviegenres // not necessary
-Moviegenre model:
+### Moviegenre model:
     moviegenre belongs_to movie
     moviegenre belongs_to genre
-Watchlist model:
+### Watchlist model:
     watchlist belongs_to user
     watchlist belongs_to movie
