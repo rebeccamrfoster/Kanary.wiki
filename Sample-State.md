@@ -104,7 +104,7 @@
 }
 ```
 
-/*
+### Associations:
 User model:
     user has_many watchlists
 
@@ -125,4 +125,3 @@ Moviegenre model:
 Watchlist model:
     watchlist belongs_to user
     watchlist belongs_to movie
-*/
