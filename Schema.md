@@ -20,7 +20,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `title`       | string    | not null                       |
+| `title`       | string    | not null, indexed              |
 | `year`        | integer   | not null                       |
 | `duration`    | integer   | not null                       |
 | `description` | string    | not null                       |
@@ -28,8 +28,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-- index on `genre_id`
-  - `genre_id` references `genres` table
+- index on `title`
 
 # `genres`
 
@@ -42,7 +41,7 @@
 
 - index on `name, unique: true`
 
-# `movies` and `genres` Join Table
+# `moviegenres` (joins table between `movies` and `genres`)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -57,7 +56,7 @@
 - index on `genre_id`
   - `genre_id` references `genres` table
 
-# `watchlists`
+# `watchlists` (joins table between `users` and `movies`)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -66,3 +65,8 @@
 | `movie_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+- index on `user_id`
+  - `movie_id` references `users` table
+- index on `movie_id`
+  - `genre_id` references `movies` table
