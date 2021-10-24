@@ -4,18 +4,26 @@
 - `SplashContent`
 
 `/login`
+- `SessionForm`
 
 `/logout`
+- `SplashContent`
 
 `/frontpage`
+- `MovieIndex`
+  - `MovieIndexItem`
 
 `/video/name-of-video`
 
-`/subject`
+`/subjects`
+- `GenreIndex`
 
-`/category/384`
+`/category/:genreId`
+- `GenreIndexItem`
 
-`/user/24/watch-list`
+`/user/:userId/watch-list`
+- ``
 
-`/s?query=lady%20bird`
+`/s?query=my%20search%20terms`
+- ``
 
