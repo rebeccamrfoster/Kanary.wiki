@@ -56,7 +56,7 @@
 - index on `genre_id`
   - `genre_id` references `genres` table
 
-# `watchlists` (joins table between `users` and `movies`)
+# `watchlists` ### (joins table between `users` and `movies`)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -67,6 +67,6 @@
 | `updated_at` | datetime  | not null                       |
 
 - index on `user_id`
-  - `movie_id` references `users` table
+  - `user_id` references `users` table
 - index on `movie_id`
-  - `genre_id` references `movies` table
+  - `movie_id` references `movies` table
