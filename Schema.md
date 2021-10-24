@@ -41,8 +41,7 @@
 
 - index on `name, unique: true`
 
-# `moviegenres`
-### (joins table between `movies` and `genres`)
+# `moviegenres` (joins table between `movies` and `genres`)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -57,8 +56,7 @@
 - index on `genre_id`
   - `genre_id` references `genres` table
 
-# `watchlists`
-### (joins table between `users` and `movies`)
+# `watchlists` (joins table between `users` and `movies`)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
