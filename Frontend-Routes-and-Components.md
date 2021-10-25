@@ -25,17 +25,17 @@
 - `/signup`
   - `SessionForm`
 
-- `/frontpage`
+- `/movies` // frontpage
   - `MovieIndex`
     - `MovieIndexItem`
 
-- `/video/name-of-video` /movie/:movieId
+- `/movies/:movieId`
   - `MovieShow`
 
-- `/subjects`
+- `/genres` // /subjects
   - `GenreIndex`
 
-- `/category/:genreId`
+- `/genres/:genreId` // /category/:genreId
   - `MovieIndexItem`
 
 - `/user/:userId/watchlist`
@@ -43,5 +43,5 @@
     - `WatchlistIndexItem`
 
 - `/s?query=my%20search%20terms`
-  - ``
+  - `Search`
 
