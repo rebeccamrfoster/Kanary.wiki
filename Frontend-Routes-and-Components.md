@@ -3,11 +3,17 @@
 ## Component Hierarchy:
 ```JSX
 <Root>
-   <HashRouter>
-      <Navbar/> // contains Kanary logo; search bar; dropdown "Browse" menu; dropdown "Name" menu to select "Watchlist" or "Logout"
-      // main component is injected here
-      <Footer/> // contains logos and links for GitHub, LinkedIn, and portfolio website; personal picture; credits for images/videos
-   </HashRouter>
+   <Provider>
+      <HashRouter>
+         <App>
+            <Navbar/> // contains Kanary logo; search bar; dropdown "Browse" menu; dropdown "Name" menu to select "Watchlist" or "Logout"
+            <Switch>
+               // main component is injected here
+            </Switch>
+            <Footer/> // contains logos and links for GitHub, LinkedIn, and portfolio website; personal picture; credits for images/videos
+         </App>
+      </HashRouter>
+   <Provider>
 </Root>
 ```
 
