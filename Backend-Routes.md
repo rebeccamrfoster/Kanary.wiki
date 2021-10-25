@@ -24,4 +24,4 @@
 ### `watchlists`
 - `GET /api/users/:user_id/watchlists` -- returns all movies in the user's watchlist
 - `POST /api/users/:user_id/watchlists/:id` -- adds movie with the given id to the user's watchlist
-- `DELETE /api/watchlists/:id` -- removes movie with the given id to the currentUser's watchlist
+- `DELETE /api/users/:user_id/watchlists/:id` -- removes movie with the given id from the user's watchlist
