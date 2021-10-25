@@ -11,13 +11,17 @@
 
 ### `users`
 - `POST /api/users` -- sign up and create new user
+- `GET /api/users/:id` -- returns information for a single user with the given id
 
 ### `movies`
-- `GET /api/movies` -- returns all movies in the database, organized by genre
-- `GET /api/movies/:id` -- returns a single movie with the given id
-
-
+- `GET /api/movies` -- returns all movies in the database
+- `GET /api/movies/:id` -- returns information for a single movie with the given id
 
 ### `genres`
+- `GET /api/genres` -- returns all genres in the database
+- `GET /api/genres/:id` -- returns all movies associated with the given genre id
 
 ### `watchlists`
+- `GET /api/users/:user_id/watchlists` -- returns all movies in the user's watchlist
+- `POST /api/users/:user_id/watchlists/:id` -- adds movie with the given id to the user's watchlist
+- `DELETE /api/watchlists/:id` -- removes movie with the given id to the currentUser's watchlist
