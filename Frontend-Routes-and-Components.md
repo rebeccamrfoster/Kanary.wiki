@@ -4,9 +4,9 @@
 ```JSX
 <Root>
    <HashRouter>
-      <Navbar/> // contains Logo, dropdown "Browse" menu, dropdown "${Name}" menu to select Watchlist
+      <Navbar/> // contains Kanary logo; dropdown "Browse" menu; dropdown "Name" menu to select Watchlist
          // main component is injected here
-      <Footer/>
+      <Footer/> // contains logos and links for GitHub, LinkedIn, and portfolio website; personal picture; credits for images/videos
    </HashRouter>
 </Root>
 ```
