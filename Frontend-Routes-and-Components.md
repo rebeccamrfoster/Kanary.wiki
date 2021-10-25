@@ -3,11 +3,11 @@
 # Component Hierarchy:
 ```JSX
 <Root>
-  <HashRouter>
-    <Navbar/>
-      // main component is injected here
-    <Footer/>
-  </HashRouter>
+   <HashRouter>
+      <Navbar/>
+         // main component is injected here
+      <Footer/>
+   </HashRouter>
 </Root>
 ```
 
