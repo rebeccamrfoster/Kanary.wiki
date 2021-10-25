@@ -1,5 +1,13 @@
 # Frontend Routes and Components
 
+# Component Hierarchy:
+```JSX
+<Root>
+  <HashRouter>
+```
+
+
+
 - `NavBar` will be visible on all routes, containing Logo, dropdown Browse menu, dropdown "Rebecca" menu for Watchlist
 - Footer will be visible on all routes
 
