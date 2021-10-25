@@ -25,6 +25,8 @@
 - `/signup`
   - `SessionForm`
 
+// Protected Routes:
+
 - `/movies` // frontpage
   - `MovieIndex`
     - `MovieIndexItem`
