@@ -4,43 +4,45 @@
 ```JSX
 <Root>
    <HashRouter>
-      <Navbar/> // contains Kanary logo; dropdown "Browse" menu; dropdown "Name" menu to select Watchlist
-         // main component is injected here
+      <Navbar/> // contains Kanary logo; dropdown "Browse" menu; dropdown "Name" menu to select "Watchlist" or "Logout"
+      // main component is injected here
       <Footer/> // contains logos and links for GitHub, LinkedIn, and portfolio website; personal picture; credits for images/videos
    </HashRouter>
 </Root>
 ```
 
+# Frontend Routes:
+<Route path="/red" component={ Red } />
 
+- `/`
+  - `SplashContent`
 
-- `NavBar` will be visible on all routes, containing Logo, dropdown Browse menu, dropdown "Rebecca" menu for Watchlist
-- Footer will be visible on all routes
+- `/logout`
+  - `SplashContent`
 
-`/`
-- `SplashContent`
+- `/login`
+  - `SessionForm`
 
-`/login`
-- `SessionForm`
+- `/signup`
+  - `SessionForm`
 
-`/logout`
-- `SplashContent`
+- `/frontpage`
+  - `MovieIndex`
+    - `MovieIndexItem`
 
-`/frontpage`
-- `MovieIndex`
+- `/video/name-of-video`
+  - `MovieShow`
+
+- `/subjects`
+  - `GenreIndex`
+
+- `/category/:genreId`
   - `MovieIndexItem`
 
-`/video/name-of-video`
-- 
+- `/user/:userId/watchlist`
+  - `WatchlistIndex` // or should this still be `MovieIndex` and `MovieIndexItem`, only styled differently with CSS?
+    - `WatchlistIndexItem`
 
-`/subjects`
-- `GenreIndex`
-
-`/category/:genreId`
-- `MovieIndexItem`
-
-`/user/:userId/watch-list`
-- ``
-
-`/s?query=my%20search%20terms`
-- ``
+- `/s?query=my%20search%20terms`
+  - ``
 
