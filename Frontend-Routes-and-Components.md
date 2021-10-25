@@ -4,6 +4,11 @@
 ```JSX
 <Root>
   <HashRouter>
+    <Navbar/>
+      // main component is injected here
+    <Footer/>
+  </HashRouter>
+</Root>
 ```
 
 
