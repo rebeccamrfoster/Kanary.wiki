@@ -4,12 +4,7 @@
 ```JSX
 <Root>
    <HashRouter>
-      <Navbar> // contains Kanary logo; search bar; dropdown "Browse" menu; dropdown "Name" menu to select "Watchlist" or "Logout"
-         <NavLink to="/"/> // Kanary logo
-         <SearchBar/>      // search by title or director
-         <Browse/>         // dropdown menu with Genres
-         <Options/>        // dropdown menu with options to navigate to "Watchlist" or "Logout"
-      </Navbar>
+      <Navbar/> // contains Kanary logo; search bar; dropdown "Browse" menu; dropdown "Name" menu to select "Watchlist" or "Logout"
       // main component is injected here
       <Footer/> // contains logos and links for GitHub, LinkedIn, and portfolio website; personal picture; credits for images/videos
    </HashRouter>
