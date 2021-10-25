@@ -1,5 +1,8 @@
 # Frontend Routes and Components
 
+- `NavBar` will be visible on all routes, containing Logo, dropdown Browse menu, dropdown "Rebecca" menu for Watchlist
+- Footer will be visible on all routes
+
 `/`
 - `SplashContent`
 
@@ -14,12 +17,13 @@
   - `MovieIndexItem`
 
 `/video/name-of-video`
+- 
 
 `/subjects`
 - `GenreIndex`
 
 `/category/:genreId`
-- `GenreIndexItem`
+- `MovieIndexItem`
 
 `/user/:userId/watch-list`
 - ``
