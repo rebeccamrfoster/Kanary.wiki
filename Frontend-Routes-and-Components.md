@@ -1,6 +1,6 @@
 # Frontend Routes and Components
 
-# Component Hierarchy:
+### Component Hierarchy:
 ```JSX
 <Root>
    <HashRouter>
