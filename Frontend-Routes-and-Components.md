@@ -1,6 +1,6 @@
 # Frontend Routes and Components
 
-### Component Hierarchy:
+## Component Hierarchy:
 ```JSX
 <Root>
    <HashRouter>
@@ -11,10 +11,9 @@
 </Root>
 ```
 
-# Frontend Routes:
-<Route path="/red" component={ Red } />
+## Frontend Routes:
 
-- `/`
+- `<Route path="/">`
   - `SplashContent`
 
 - `/logout`
