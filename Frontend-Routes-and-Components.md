@@ -4,7 +4,7 @@
 ```JSX
 <Root>
    <HashRouter>
-      <Navbar/>
+      <Navbar/> // contains Logo, dropdown "Browse" menu, dropdown "${Name}" menu to select Watchlist
          // main component is injected here
       <Footer/>
    </HashRouter>
