@@ -28,10 +28,10 @@
   - `Splash`
 
 - `/login`
-  - `SessionForm`
+  - `LoginForm`
 
 - `/signup`
-  - `SessionForm`
+  - `SignupForm`
 
 ### `<ProtectedRoute/>`
 
