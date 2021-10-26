@@ -19,7 +19,7 @@
 
 ## Frontend Routes:
 
-### <AuthRoute/>
+### `<AuthRoute/>`
 
 - `/`
   - `Splash`
@@ -33,7 +33,7 @@
 - `/signup`
   - `SessionForm`
 
-### <ProtectedRoute/>
+### `<ProtectedRoute/>`
 
 - `/movies`
   - `MovieIndex`
