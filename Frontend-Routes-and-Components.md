@@ -36,7 +36,7 @@
 ### `<ProtectedRoute/>`
 
 - `/movies`
-  - `MovieIndex`
+  - `MovieIndex` -- movies are organized on page according to genre
     - `MovieIndexItem`
 
 - `/movies/:movieId`
@@ -46,11 +46,11 @@
   - `GenreIndex`
 
 - `/genres/:genreId`
-  - `MovieIndex` -- reuse MovieIndex component, but with conditional logic that movie id and genre id are associated in moviegenres table
-  - `MovieIndexItem`
+  - `MovieIndex` -- reuse MovieIndex component, but with conditional logic that movie id and genre id are associated by moviegenres table
+    - `MovieIndexItem`
 
 - `/user/:userId/watchlists`
-  - `WatchlistIndex` // or should this still be `MovieIndex` and `MovieIndexItem`, only styled differently with CSS?
+  - `WatchlistIndex`
     - `WatchlistIndexItem`
 
 - `/search/:query`
