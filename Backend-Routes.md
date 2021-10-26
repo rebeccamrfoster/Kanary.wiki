@@ -6,8 +6,8 @@
 ## API Endpoints
 
 ### `session`
-- `POST /api/sessions` -- login and create new session
-- `DELETE /api/sessions` -- logout and destroy session
+- `POST /api/session` -- login and create new session
+- `DELETE /api/session` -- logout and destroy session
 
 ### `users`
 - `POST /api/users` -- sign up and create new user
