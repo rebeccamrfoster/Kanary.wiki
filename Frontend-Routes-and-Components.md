@@ -42,7 +42,7 @@
 - `/movies/:movieId`
   - `MovieShow`
 
-- `/genres` -- displays names genres as list across screen, without images or videos
+- `/genres` -- displays names of genres as list, without images or videos
   - `GenreIndex`
 
 - `/genres/:genreId`
