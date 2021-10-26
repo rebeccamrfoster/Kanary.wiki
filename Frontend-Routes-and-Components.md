@@ -19,11 +19,13 @@
 
 ## Frontend Routes:
 
+### <AuthRoute/>
+
 - `/`
-  - `SplashContent`
+  - `Splash`
 
 - `/logout`
-  - `SplashContent`
+  - `Splash`
 
 - `/login`
   - `SessionForm`
@@ -31,25 +33,26 @@
 - `/signup`
   - `SessionForm`
 
-// Protected Routes:
+### <ProtectedRoute/>
 
-- `/movies` // frontpage
+- `/movies`
   - `MovieIndex`
     - `MovieIndexItem`
 
 - `/movies/:movieId`
   - `MovieShow`
 
-- `/genres` // /subjects
+- `/genres` -- displays names genres as list across screen, without images or videos
   - `GenreIndex`
 
-- `/genres/:genreId` // /category/:genreId
+- `/genres/:genreId`
+  - `MovieIndex` -- reuse MovieIndex component, but with conditional logic that movie id and genre id are associated in moviegenres table
   - `MovieIndexItem`
 
-- `/user/:userId/watchlist`
+- `/user/:userId/watchlists`
   - `WatchlistIndex` // or should this still be `MovieIndex` and `MovieIndexItem`, only styled differently with CSS?
     - `WatchlistIndexItem`
 
-- `/s?query=my%20search%20terms`
-  - `Search`
+- `/search/:query`
+  - `SearchResults`
 
