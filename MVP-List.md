@@ -13,7 +13,7 @@ Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary 
 
 ### 3. Genre (2 days)
 - Upon logging in, films are organized by genre on the film index page
-- Films are displayed in rows like conveyor belts - clicking an arrow on either side of the row causes the row to shift and a new selection of films to appear
+- Films are displayed in rows as carousels - clicking an arrow on either side of the row causes the row to shift and a new selection of films to appear
 - Clicking on any genre header redirects to a new page containing a list of films within that genre
 - Each film's title appears directly below its thumbnail
 - When hovering over a particular film:
@@ -43,8 +43,8 @@ Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary 
 
 ### _Bonus_: Time Passed Since Adding to WatchList
 - Each film on the Watchlist is displayed with a timestamp that indicates how many days ago the film was added to the Watchlist
-### _Bonus_: Film Conveyer Belt on Landing Page
-- Users who have not yet logged in can scroll down to see two conveyer belt rows of un-clickable films
+### _Bonus_: Film Carousel on Landing Page
+- Users who have not yet logged in can scroll down to see two carousel rows of un-clickable films
 ### _Bonus_: Share
 - Upon opening a particular film in its show page, logged in users can click "Share" and copy the provided link to share the film
 ### _Bonus_: Ratings
