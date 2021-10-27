@@ -24,9 +24,6 @@
 - `/`
   - `Splash`
 
-- `/logout`
-  - `Splash`
-
 - `/login`
   - `LoginForm`
 
@@ -46,13 +43,14 @@
   - `GenreIndex`
 
 - `/genres/:genreId`
-  - `MovieIndex` -- reuse MovieIndex component, but with conditional logic that movie id and genre id are associated by moviegenres table
+  - `MovieIndex` -- reuse MovieIndex component, but with movies associated with given genreId
     - `MovieIndexItem`
 
 - `/user/:userId/watchlists`
-  - `WatchlistIndex`
-    - `WatchlistIndexItem`
+  - `MovieIndex` -- reuse MovieIndex component, but with movies associated with given userId
+    - `MovieIndexItem`
 
 - `/search/:query`
-  - `SearchResults`
+  - `MovieIndex` -- reuse MovieIndex component, but with movies whose title, director, or description matches query string
+    - `MovieIndexItem`
 
