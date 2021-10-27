@@ -11,9 +11,7 @@ Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary 
 - Users cannot access website features without logging in (e.g., Genre, Adding to My Watchlist, Video Playback, Search)
 - Appropriate error messages are displayed when the user provides incorrect credentials
 
-### 3. Production README (1/2 day)
-
-### 4. Genre (2 days)
+### 3. Genre (2 days)
 - Upon logging in, films are organized by genre on the film index page
 - Films are displayed in rows like conveyor belts - clicking an arrow on either side of the row causes the row to shift and a new selection of films to appear
 - Clicking on any genre header redirects to a new page containing a list of films within that genre
@@ -23,7 +21,7 @@ Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary 
   - Users can click "Watch" or anywhere else on the thumbnail, opening the film's show page where users can proceed to watch it
   - Users can click "+ My List" to add the film to their Watchlist
 
-### 5. My Watchlist (CRUD) (2 days)
+### 4. My Watchlist (CRUD) (2 days)
 - When hovering over a particular film on the film index page, users can click "+ My List" to add it to their Watchlist
 - When the film's show page is opened, users can click "+ My List" to add it to their Watchlist
 - Users can click on "My Watchlist" from any page on the website to view the list of films on their Watchlist
@@ -31,13 +29,15 @@ Kanary is a clone of Kanopy. Intended for use in an educational setting, Kanary 
   - Clicking "Watch Now" opens the film's show page
   - Clicking "Remove" deletes the film from the user's Watchlist
 
-### 6. Video Playback (2 days)
+### 5. Video Playback (2 days)
 - Upon opening a particular film's show page, users can click play on the thumbnail to begin watching the film
 - The film's show page displays its thumbnail, title, description, running time, year, filmmakers/director, and subject/genre
 
-### 7. Search (2 days)
+### 6. Search (2 days)
 - From any page, users can type in the search bar at the top of the screen to search films by genre, title, or director
 - From any page, users can select a genre from a dropdown menu at the top of the screen, which redirects to a new page containing a list of films within that genre
+
+### 7. Production README (1/2 day)
 
 # BONUS
 
