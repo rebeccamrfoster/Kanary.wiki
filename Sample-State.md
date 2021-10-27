@@ -7,12 +7,14 @@
             24: {
                 id: 24,
                 name: "Rebecca Foster",
-                email: "rebeccamrfoster@gmail.com"
+                email: "rebeccamrfoster@gmail.com",
+                movieIds: [3]
             },
             60: {
                 id: 60,
                 name: "Andrea Ryan",
-                email: "andrearyan@hotmail.com"
+                email: "andrearyan@hotmail.com",
+                movieIds: [1, 2]
             }
         },
         movies: {
@@ -23,6 +25,7 @@
                 duration: 111,
                 description: "Oscar-winner for Best Picture, MOONLIGHT is a moving and transcendent look at three defining chapters in the life of Chiron, a young man growing up in Miami.",
                 director: "Barry Jenkins",
+                genreIds: [1, 2]
             },
             2: {
                 id: 1,
@@ -31,6 +34,7 @@
                 duration: 83,
                 description: "In the early morning hours of June 28, 1969, police raided the Stonewall Inn, a popular gay bar in the Greenwich Village section of New York City.",
                 director: "David Heilbroner, Kate Davis", // What if a movie has more than one director? ["David Heilbroner", "Kate Davis"]
+                genreIds: [1]
             },
             3: {
                 id: 3,
@@ -38,21 +42,25 @@
                 year: 2016,
                 duration: 94,
                 description: "An Oscar-nominated documentary narrated by Samuel L. Jackson, I AM NOT YOUR NEGRO explores the continued peril America faces from institutionalized racism.",
-                director: "Raoul Peck"
+                director: "Raoul Peck",
+                genreIds: [2]
             }
         },
         genres: {
             1: {
                 id: 1,
-                name: "LGBTQ Cinema"
+                name: "LGBTQ Cinema",
+                movieIds: [1, 2]
             },
             2: {
                 id: 2,
-                name: "Ethnicity & Identity"
+                name: "Ethnicity & Identity",
+                movieIds: [1, 3]
             },
             3: {
                 id: 3,
-                name: "Historical Perspectives"
+                name: "Historical Perspectives",
+                movieIds: [2]
             }
         },
         moviegenres: { // joins table between movies and genres
@@ -94,9 +102,7 @@
         loading: false
     },
     errors: {
-        login: [
-            "The email or password you've entered is incorrect. Please try again."
-        ]
+        session: ["The email or password you've entered is incorrect. Please try again."]
     },
     session: {
         currentUserId: 24,
@@ -118,7 +124,7 @@
 ### Genre model:
     genre has_many moviegenres
 
-    has_many movies through moviegenres // not necessary
+    has_many movies through moviegenres
 ### Moviegenre model:
     moviegenre belongs_to movie
     moviegenre belongs_to genre
