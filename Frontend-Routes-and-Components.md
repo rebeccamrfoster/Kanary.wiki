@@ -48,7 +48,7 @@
 
 - `/user/:userId/watchlists`
   - `MovieIndex` -- reuse MovieIndex component, but with movies associated with given userId
-    - `MovieIndexItem`
+    - `WatchlistIndexItem` -- styling will be different for individual items
 
 - `/search/:query`
   - `MovieIndex` -- reuse MovieIndex component, but with movies whose title, director, or description matches query string
