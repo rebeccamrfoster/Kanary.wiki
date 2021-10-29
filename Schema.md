@@ -24,7 +24,7 @@
 | `year`        | integer   | not null                       |
 | `duration`    | integer   | not null                       |
 | `description` | text      | not null                       |
-| `director`    | string    | not null                       |
+| `director`    | string    | not null, indexed              |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
