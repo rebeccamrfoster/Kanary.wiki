@@ -29,6 +29,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 - index on `title`
+- index on `director`
 
 # `genres`
 
