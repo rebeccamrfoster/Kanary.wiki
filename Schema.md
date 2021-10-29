@@ -23,7 +23,7 @@
 | `title`       | string    | not null, indexed              |
 | `year`        | integer   | not null                       |
 | `duration`    | integer   | not null                       |
-| `description` | string    | not null                       |
+| `description` | text      | not null                       |
 | `director`    | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
